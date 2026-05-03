@@ -1,0 +1,19 @@
+// header section style
+header{
+    .head{
+        background-image: url(/public/images/section\ 1.jpg);
+        .nav-link{
+            font-size: 1.05rem !important;
+            &:hover{
+                color: white !important;
+                background-color:$blue;
+            }
+        }
+        .w-36{  
+            font-size: 1.05rem !important;
+            @include  media-min-lg-x{
+                width: 36%;
+            }
+        }
+    }
+}

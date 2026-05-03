@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.ff{
+    font-family: $font-family;
+}
+.bg-blue{
+background-color: $blue;
+}
+.fw{
+    font-size: 1.05rem !important;
+}
+.clr{
+    color: $text-clr;
+}
+.step-text{  
+    font-weight: 600 !important;      
+}
+.fs-10{
+    font-size: 1.2rem !important;
+    text-align: justify;
+}
+.lh{
+    line-height: 1.6;
+}
+.txt{
+    text-align: justify;
+}
+.text-success{
+    color: $green !important;
+}
+.w-s{
+    word-spacing:2px ;
+}
+.mb{
+    margin-bottom: 6rem  !important;
+}
+.hover_section {
+    &:hover {
+      .para_text_size {
+        transition: all 0.3s ease;
+        transform: scale(0.9);
+      }
+   }
+  }
+  .w-25{
+    height: 33px !important;
+    width: 33px !important;
+  }
+  .bg-org{
+    background-color: $light;
+}
+.bg-orge{
+    background-color: $org;
+}
+.fw-7{
+    font-weight: 600;
+}
+.fs-7{
+    font-size: 18.5px !important;
+    // font-weight: 400;
+}
+.fs-12{
+    font-size:21px !important;
+}
+.pb-8{
+    padding-bottom: 8rem !important;
+}
+.brd{
+   border-bottom: 1px dotted !important;
+}
+.h2{
+// font-size:32.5px !important;
+font-size:  32.34px !important;
+}
+.fs-42{
+    font-size: 24.64px !important;
+}
+.fs-34{
+    font-size: 26.18px !important;
+}
+.fs-50{
+    font-size:  19.25px !important;
+}

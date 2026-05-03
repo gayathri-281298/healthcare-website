@@ -1,0 +1,113 @@
+@import'./abstracts/variables';
+@import'./mixins/breakpoints';
+@import'./abstracts/common';
+@import'./includes/header';
+@import'./includes/footer';
+
+main{
+    //=============== Easy Steps to get your solution section style start   ========================
+    .step{
+       
+        .img-text{
+            @include media-min-xl{
+            font-size: 1.2rem !important;
+        }
+        }
+        .w-80{
+            width: 90px !important;
+        }
+        .step-clr{
+            background-color: $bg !important;
+        }
+        .bg{
+            background-color: $img-bg;
+            color: black;
+            &:hover{
+                background-color: $blue;
+                color:$white;
+            }
+        }
+    }
+    //=============== Easy Steps to get your solution section style end   =======================
+     //======================= our consulting section style start  ==============================
+     .consult{
+        background-color: $bg;
+        .bg-wh{
+            background-color: $white;
+            color: $text-clr;
+            &:hover{
+                background-color: $blue;
+                color: $white;
+            }
+         .read{
+            background-color: $blue;
+            color:$white;
+            &:hover{
+                background-color: $white;
+                color: $blue;
+            }
+         }
+        }
+        .image{
+            height: 70px;
+            width: 70px;
+            background-color:$white;
+        }
+        .image-clr{
+            background-color: $grey;
+        }
+      
+     }
+     //======================= our consulting section style end  ================================
+     .free{
+        background-image: url(/public/images/Rectangle\ 155.png);
+        .mn-5{
+            
+            @include media-min-lg{
+                margin-top: -4rem;
+                height: 110% !important;
+            }
+        }
+    }
+    // ====================== team style start
+    .team{
+        .mn-2{
+            margin-top: -2.5rem;
+        }
+        .w75{
+            @include media-min-xxl{
+                width: 80% !important;
+            }  
+        }
+        .team-txt{
+            font-size:1.02rem !important;
+            font-weight: 500 !important;
+        }
+        .title{
+            font-weight: 600 !important;
+        }
+        .carousel-indicators [data-bs-target]{
+            height: 16px !important;
+            width: 16px !important;
+            border-radius: 50%;
+            border: 3px solid $blue;
+            box-sizing: border-box;
+        }
+        .carousel-indicators .active{
+            background-color: $blue;
+        }  
+    }
+    .spl{
+        .avatar{
+            height: 110px;
+            width: 110px;
+        }
+        .bg-light-blue{
+            background-color: #e6f4fb;
+        }
+        .bg-light-grey{
+            background-color: #F8F8F8;
+        }
+    }
+  
+}
